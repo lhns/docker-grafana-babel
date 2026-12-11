@@ -1,4 +1,4 @@
-FROM grafana/grafana:13.3.1
+FROM grafana/grafana:13.4.0
 
 USER root
 
